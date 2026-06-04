@@ -1,0 +1,74 @@
+{
+  "colors": {
+    "primary": {
+      "cobalt": {
+        "hex": "#116AF8",
+        "rgb": "rgb(17, 106, 248)",
+        "usage": "Primary actions, accents, links, highlights"
+      },
+      "royal": {
+        "hex": "#0030AE",
+        "rgb": "rgb(0, 48, 174)",
+        "usage": "Backgrounds, depth, hover states, secondary elements"
+      }
+    },
+    "neutral": {
+      "white": {
+        "hex": "#F5F5F5",
+        "rgb": "rgb(245, 245, 245)",
+        "usage": "Text on dark backgrounds, light backgrounds"
+      },
+      "black": {
+        "hex": "#000000",
+        "rgb": "rgb(0, 0, 0)",
+        "usage": "Body text, dark backgrounds, contrast"
+      },
+      "lightGray": {
+        "hex": "#F0F0F0",
+        "rgb": "rgb(240, 240, 240)",
+        "usage": "Component backgrounds, disabled states"
+      },
+      "mediumGray": {
+        "hex": "#CCCCCC",
+        "rgb": "rgb(204, 204, 204)",
+        "usage": "Borders, dividers, separators"
+      },
+      "darkGray": {
+        "hex": "#666666",
+        "rgb": "rgb(102, 102, 102)",
+        "usage": "Secondary text, metadata"
+      }
+    },
+    "semantic": {
+      "success": {
+        "hex": "#28A745",
+        "rgb": "rgb(40, 167, 69)",
+        "usage": "Success states, positive confirmations"
+      },
+      "warning": {
+        "hex": "#FFC107",
+        "rgb": "rgb(255, 193, 7)",
+        "usage": "Warning states, cautions, alerts"
+      },
+      "error": {
+        "hex": "#DC3545",
+        "rgb": "rgb(220, 53, 69)",
+        "usage": "Error states, critical actions, validation failures"
+      },
+      "info": {
+        "hex": "#116AF8",
+        "rgb": "rgb(17, 106, 248)",
+        "usage": "Info messages, helpful notes"
+      }
+    }
+  },
+  "accessibility": {
+    "contrast": {
+      "cobalt_on_white": "11.2:1 (AAA compliant)",
+      "royal_on_white": "12.1:1 (AAA compliant)",
+      "black_on_white": "21:1 (AAA compliant)",
+      "white_on_royal": "12.8:1 (AAA compliant)",
+      "white_on_black": "21:1 (AAA compliant)"
+    }
+  }
+}

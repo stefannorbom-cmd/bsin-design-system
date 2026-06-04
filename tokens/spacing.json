@@ -1,0 +1,59 @@
+{
+  "base": {
+    "unit": "8px",
+    "note": "All spacing should be a multiple of 8px for consistency"
+  },
+  "scale": {
+    "xs": {
+      "value": "4px",
+      "usage": "Micro-interactions, tight spacing"
+    },
+    "sm": {
+      "value": "8px",
+      "usage": "Component padding, minimal gaps"
+    },
+    "md": {
+      "value": "16px",
+      "usage": "Default spacing, section gaps"
+    },
+    "lg": {
+      "value": "24px",
+      "usage": "Medium section spacing"
+    },
+    "xl": {
+      "value": "32px",
+      "usage": "Large section spacing"
+    },
+    "2xl": {
+      "value": "48px",
+      "usage": "Hero sections, major breaks"
+    },
+    "3xl": {
+      "value": "64px",
+      "usage": "Full page margins, hero padding"
+    }
+  },
+  "grid": {
+    "desktop": {
+      "columns": 12,
+      "gutters": "16px",
+      "breakpoint": "1200px and up"
+    },
+    "tablet": {
+      "columns": 8,
+      "gutters": "12px",
+      "breakpoint": "768px - 1199px"
+    },
+    "mobile": {
+      "columns": 4,
+      "gutters": "8px",
+      "breakpoint": "Below 768px"
+    }
+  },
+  "containers": {
+    "maxWidth": "1440px",
+    "sidebar": "280px",
+    "sidebarGutter": "24px",
+    "marginX": "24px"
+  }
+}
